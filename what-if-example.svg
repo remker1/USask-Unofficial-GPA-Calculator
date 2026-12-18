@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" aria-labelledby="title desc">
+<title id="title">USask GPA Calculator: what-if example</title>
+<desc id="desc">With fictional grades, an 88 percent average across 9 credit hours becomes 85 percent across 12 credit hours after adding a 3-credit course at 76 percent.</desc>
+<rect x="0.5" y="0.5" width="959" height="331" rx="24" fill="#0f2220" stroke="#35594d"/>
+<g font-family="system-ui, sans-serif">
+<text x="44" y="54" fill="#98e2b7" font-size="16" font-weight="700" letter-spacing="2">FICTIONAL COURSE DATA</text>
+<text x="44" y="102" fill="#f4fff9" font-size="35" font-weight="700">What if I add one more course?</text>
+<rect x="44" y="131" width="351" height="135" rx="16" fill="#193630" stroke="#42695b"/>
+<rect x="565" y="131" width="351" height="135" rx="16" fill="#e1f5e9"/>
+<text x="68" y="166" fill="#b9d8cb" font-size="17" font-weight="600">Starting estimate</text>
+<text x="68" y="221" fill="#ffffff" font-size="51" font-weight="750">88%</text>
+<text x="68" y="247" fill="#b9d8cb" font-size="17">9 credit hours</text>
+<text x="589" y="166" fill="#315e4d" font-size="17" font-weight="600">With a projected course</text>
+<text x="589" y="221" fill="#0f3025" font-size="51" font-weight="750">85%</text>
+<text x="589" y="247" fill="#315e4d" font-size="17">12 credit hours</text>
+<path d="M422 207h111m-13-12 13 12-13 12" fill="none" stroke="#98e2b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="185" text-anchor="middle" fill="#c3e5d4" font-size="16">3 credits at 76%</text>
+<text x="44" y="305" fill="#b9d8cb" font-size="16">Credit-weighted percentage  ·  Unofficial estimate</text>
+</g></svg>
